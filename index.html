@@ -1,155 +1,571 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Curso de Violão, Canto e Bateria - Musical Formação</title>
-        <link rel="stylesheet" href="style.css">
-        <meta name="description" content="Cursos de música e arte para todas as idades: violão, guitarra, canto, piano, violino, saxofone e muito mais. Venha aprender com a  musical formação.">
-        <!-- Palavras-chave (não influenciam muito hoje, mas alguns motores ainda usam) -->
-    <meta name="keywords" content="escola de música, curso de violão, curso de canto, curso de piano, musical formação">
-        <link rel="shortcut icon" href="assets/guitarra22.png" type="image/x-icon">
-    <!-- Quem é o autor -->
-        <meta name="author" content="Musical formação">
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-L1S8G50SMV"></script>
-        <script>
+<html lang="pt-BR" class="sem-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Formação | Escola de Música no Centro de Nova Iguaçu</title>
+    <meta name="description" content="Aulas de música para todas as idades em Nova Iguaçu: violão, guitarra, contrabaixo, canto, piano, violino, saxofone, teclado e bateria. Agende sua aula experimental gratuita.">
+    <meta name="author" content="Musical Formação">
+    <meta name="theme-color" content="#0a0714">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Musical Formação">
+    <meta property="og:title" content="Musical Formação | Escola de Música no Centro de Nova Iguaçu">
+    <meta property="og:description" content="Aulas para todas as idades, do primeiro acorde ao palco. Conheça os 9 cursos e agende sua aula experimental gratuita.">
+
+    <link rel="icon" href="assets/otimizadas/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/otimizadas/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.remove('sem-js');document.documentElement.classList.add('js');</script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L1S8G50SMV"></script>
+    <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-
         gtag('config', 'G-L1S8G50SMV');
-        </script>
-    </head>
-<body>
-    <!-- cabeçalho -->
-    <header class="header-primario">
-        <h2> Musical Formação </h2>
-        <img src="assets/instrumentos.png" alt="" class="instrumentos_fundo" style="width: 100%; height: 100%;">
-        <img src="assets/musical-formacao22.png" alt="Logo da Musical Formação" class="logo">
-         <div>
-            <h1>Transforme seu talento em música na escola Referência do Rio!</h1>
+    </script>
 
-            <p class="p1">Aqui você aprende com uma didática única, pensada para acelerar seu desenvolvimento musical.
-             <strong>Clique abaixo e agende sua aula experimental com nosso atendimento.</strong> </p>
-             
-            <a href="https://wa.me/5521959565247" class="agendar">Agendar Aula Experimental</a>
-         </div>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Musical Formação",
+        "description": "Escola de música no Centro de Nova Iguaçu com aulas para todas as idades e níveis.",
+        "telephone": "+55 21 95956-5247",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "R. Azis Rachid, 29",
+            "addressLocality": "Nova Iguaçu",
+            "addressRegion": "RJ",
+            "postalCode": "26255-200",
+            "addressCountry": "BR"
+        },
+        "areaServed": "Nova Iguaçu",
+        "sameAs": ["https://www.instagram.com/musicalformacaoschool1/"]
+    }
+    </script>
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho" id="cabecalho">
+        <div class="container cabecalho__interno">
+            <a class="marca" href="#inicio" aria-label="Musical Formação — voltar ao início">
+                <img src="assets/otimizadas/logo.webp" alt="Musical Formação" width="555" height="192">
+            </a>
+
+            <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#escola">A escola</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#experiencia">Experiência</a></li>
+                    <li><a href="#visite">Visite</a></li>
+                </ul>
+                <a class="botao botao--verde navegacao__cta" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">
+                    Agendar aula
+                    <span class="sr-only"> (abre em nova aba)</span>
+                </a>
+            </nav>
+
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </header>
 
-    <main>
-         <section class="sessao-inicial">
-                <h2> Aprenda com os melhores </h2>
+    <main id="conteudo">
+        <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+            <img class="hero__fundo" src="assets/otimizadas/instrumentos.webp" alt="" width="1717" height="916" fetchpriority="low">
+            <div class="hero__brilho" aria-hidden="true"></div>
 
-                <p>Professores altamente qualificados, com formação em grandes faculdades de música e
-                sólida carreira profissional como solistas, sidemen e músicos de estúdio.</p>
+            <div class="container hero__grade">
+                <div class="hero__conteudo">
+                    <p class="hero__olho">
+                        <span class="hero__pulso" aria-hidden="true"></span>
+                        Escola de música no Centro de Nova Iguaçu
+                    </p>
 
-                <p>Mais do que técnica, eles vivem a música como um estilo de vida e transmitem
-                essa experiência em cada aula.</p>
+                    <h1 id="titulo-hero">Seu talento merece um <span class="script">palco</span>.</h1>
 
-                <p><strong class="strong-1">Musical Formação</strong> é uma escola vanguardista,
-                com metodologia moderna e estrutura de ponta, oferecendo instrumentos de alta qualidade
-                e um ambiente preparado para formar músicos de alto nível.</p>
-         </section>
+                    <p class="hero__texto">
+                        Aulas para todas as idades, do primeiro acorde ao palco. Aqui você aprende com
+                        professores qualificados, método e acompanhamento de verdade.
+                    </p>
 
-        <section class="sessao-NaoAprendaSozinho">
-                <h2>Se você já tentou aprender música sozinho, sabe como é frustrante!</h2>
+                    <div class="hero__acoes">
+                        <a class="botao botao--verde" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">
+                            Agendar aula experimental
+                            <span class="sr-only"> (abre em nova aba)</span>
+                        </a>
+                        <a class="botao botao--contorno" href="#cursos">
+                            Conhecer os cursos
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                        </a>
+                    </div>
 
-                <p>Vídeos soltos, dúvidas acumuladas, falta de direção e a sensação de 
-                    que está sempre começando do zero. Mas aprender música não precisa ser assim.</p>
+                    <ul class="hero__dados" aria-label="Informações da escola">
+                        <li><strong>9</strong><span>cursos</span></li>
+                        <li><strong>Todas</strong><span>as idades</span></li>
+                        <li><strong>Grátis</strong><span>aula experimental</span></li>
+                    </ul>
+                </div>
 
-                <p>Na <strong>Musical Formação</strong>, você tem acompanhamento de verdade, professores
-                 qualificados e um ambiente que impulsiona o seu crescimento.</p>
+                <div class="hero__visual" aria-hidden="true">
+                    <div class="palco">
+                        <div class="palco__luz"></div>
+                        <img class="palco__imagem" src="assets/otimizadas/baterista.webp" alt="" width="408" height="612">
+                        <div class="palco__legenda">
+                            <span class="palco__nota">♪</span>
+                            <span>Música se aprende vivendo.</span>
+                        </div>
+                    </div>
 
-                <p>Aqui, você evolui com método, prática e apoio — ao lado de pessoas que vivem o mesmo
-                 sonho que você. Porque música não é só técnica… é conexão.</p>
+                    <div class="selo">
+                        <svg viewBox="0 0 200 200" aria-hidden="true">
+                            <defs>
+                                <path id="circulo-selo" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"></path>
+                            </defs>
+                            <text>
+                                <textPath href="#circulo-selo">AULA EXPERIMENTAL • GRATUITA • AGENDE A SUA •</textPath>
+                            </text>
+                        </svg>
+                        <span class="selo__centro">♪</span>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section class="sessao-cursos">
-                <img src="assets/bateria-fundo (1).png" alt="Baterista" class="baterista"> 
-                <img src="assets/bateria-fundo (1).png" alt="Baterista" class="baterista2">      
-                <h2> Conheça Nossos Cursos </h2>
-                <ul> 
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/violao.png" alt="violao" class="img-violao"> 
-                        <li>Violão</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/guitaraIcon.png" alt="Guitarra" class="img-guitarra">
-                        <li>Guitarra</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/contra-baixo.png" alt="contrabaixo" >
-                        <li>Contrabaixo</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/canto.png" alt="canto">
-                        <li>Canto</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/pianoIcon.png" alt="piano">
-                        <li>Piano</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/violino2.png" alt="violino">
-                        <li>Violino</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/saxofone2.png" alt="saxofone">
-                        <li>Saxofone</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/teclado.png" alt="teclado">
-                        <li>Teclado</li>
-                    </a>
-                    <a href="https://wa.me/5521959565247">
-                        <img src="assets/bateriaIcon.png" alt="bateria">
-                        <li> Bateria</li>
-                    </a>
-                    
-                </ul>
-                    <br> <br> <br>
-                <p>Na Musical Formação, você vive a música de verdade. Aqui, os alunos têm a oportunidade de interagir, formar bandas e se apresentar em pocket shows frequentes — tudo em um ambiente preparado para desenvolver talento e confiança.</p> <br>
-                <p>Mas se você prefere aprender no seu ritmo, sem pressão, também é bem-vindo. Respeitamos o seu estilo.
-                Atendemos alunos de todas as idades e níveis, do iniciante ao avançado.</p>
-        </section>
-
-        <section class="venhaNosConhecer">
-            <h3>VENHA CONHECER NOSSA ESCOLA</h3>
-
-            <p>Agende uma visita e descubra uma metodologia moderna, um ambiente inspirador
-             e viva a experiência de uma aula experimental gratuita, sem compromisso.</p>
-
-            <p>Dê o primeiro passo na sua jornada musical hoje mesmo!</p>
-
-         <a href="https://wa.me/5521959565247" class="agendar">Agendar Aula Experimental</a>
-        </section>
-
-        <div class="mapa">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d919.7780222100838!2d-43.
-            453653730496214!3d-22.761221162042936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x996705d7777c75%
-            3A0xce41dcc2afc4ba32!2sR.%20Azis%20Rachid%2C%2029%20-%20Centro%2C%20Nova%20Igua%C3%A7u%20-%20RJ%2C%2026255-
-            200!5e0!3m2!1spt-BR!2sbr!4v1775580689174!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfu
-            llscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </iframe>
+        <div class="faixa" aria-hidden="true">
+            <div class="faixa__trilho">
+                <div class="faixa__grupo">
+                    <span>Violão</span><span class="faixa__estrela">✦</span>
+                    <span>Guitarra</span><span class="faixa__estrela">✦</span>
+                    <span>Contrabaixo</span><span class="faixa__estrela">✦</span>
+                    <span>Canto</span><span class="faixa__estrela">✦</span>
+                    <span>Piano</span><span class="faixa__estrela">✦</span>
+                    <span>Violino</span><span class="faixa__estrela">✦</span>
+                    <span>Saxofone</span><span class="faixa__estrela">✦</span>
+                    <span>Teclado</span><span class="faixa__estrela">✦</span>
+                    <span>Bateria</span><span class="faixa__estrela">✦</span>
+                </div>
+                <div class="faixa__grupo">
+                    <span>Violão</span><span class="faixa__estrela">✦</span>
+                    <span>Guitarra</span><span class="faixa__estrela">✦</span>
+                    <span>Contrabaixo</span><span class="faixa__estrela">✦</span>
+                    <span>Canto</span><span class="faixa__estrela">✦</span>
+                    <span>Piano</span><span class="faixa__estrela">✦</span>
+                    <span>Violino</span><span class="faixa__estrela">✦</span>
+                    <span>Saxofone</span><span class="faixa__estrela">✦</span>
+                    <span>Teclado</span><span class="faixa__estrela">✦</span>
+                    <span>Bateria</span><span class="faixa__estrela">✦</span>
+                </div>
+            </div>
         </div>
-    
-        <section class="redes-sociais">
-                <a href="https://wa.me/5521959565247"><ion-icon name="logo-whatsapp" class="logo-zapp"></ion-icon></a>
 
-                <a href="https://www.instagram.com/musicalformacaoschool1?utm_source=ig_web_button_share_sheet&igsh=ZD
-                NlZDc0MzIxNw=="><ion-icon name="logo-instagram" class="logo-inst"></ion-icon></a>
+        <section class="secao escola" id="escola" aria-labelledby="titulo-escola">
+            <span class="escola__numero" aria-hidden="true">01</span>
 
-                <a href="https://www.google.com/maps/@-22.7611559,-43.4530755,3a,75y,118.45h,102.4t/data=!3m7!1e1!3m5!1
-                suIc7lYUy4uY0L93M6yoaqQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_clie
-                nt%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-12.398339412666914%26panoid%3DuIc7lYUy4uY0L93M6yoaqQ
-                %26yaw%3D118.45429586021345!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D"><ion-icon
-                 name="navigate" class="logo-gps"></ion-icon></a>
+            <div class="container">
+                <div class="escola__cabeca" data-revelar>
+                    <div>
+                        <p class="rotulo">A escola</p>
+                        <h2 id="titulo-escola">Aqui, música se aprende com <span class="script script--escuro">direção</span>.</h2>
+                    </div>
+                    <p class="selo-referencia">Escola referência do Rio</p>
+                </div>
+
+                <div class="escola__grade">
+                    <div class="escola__texto" data-revelar>
+                        <p class="destaque">
+                            A <strong>Musical Formação</strong> é uma escola vanguardista, com metodologia
+                            moderna e estrutura de ponta.
+                        </p>
+                        <p>
+                            Um ambiente preparado para formar músicos de alto nível e para fazer você
+                            evoluir com método, prática e apoio. Mais do que técnica, nossos professores
+                            vivem a música como um estilo de vida e transmitem essa experiência em cada aula.
+                        </p>
+                        <p>
+                            A didática é pensada para acelerar o seu desenvolvimento musical, respeitando
+                            o seu ritmo e o seu nível — do iniciante ao avançado.
+                        </p>
+                    </div>
+
+                    <ul class="pilares">
+                        <li class="pilar" data-revelar style="--atraso: .08s">
+                            <span class="pilar__numero" aria-hidden="true">01</span>
+                            <div>
+                                <h3>Professores que vivem de música</h3>
+                                <p>Formação em grandes faculdades de música e sólida carreira como solistas, sidemen e músicos de estúdio.</p>
+                            </div>
+                        </li>
+                        <li class="pilar" data-revelar style="--atraso: .16s">
+                            <span class="pilar__numero" aria-hidden="true">02</span>
+                            <div>
+                                <h3>Metodologia moderna</h3>
+                                <p>Uma didática única, com direção clara e prática, para você não acumular dúvidas pelo caminho.</p>
+                            </div>
+                        </li>
+                        <li class="pilar" data-revelar style="--atraso: .24s">
+                            <span class="pilar__numero" aria-hidden="true">03</span>
+                            <div>
+                                <h3>Estrutura de ponta</h3>
+                                <p>Instrumentos de alta qualidade e um ambiente preparado para o seu crescimento musical.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <ul class="numeros" data-revelar>
+                    <li><strong>9</strong><span>cursos de instrumento e canto</span></li>
+                    <li><strong>Todas</strong><span>as idades e níveis</span></li>
+                    <li><strong>Iniciante</strong><span>ao avançado, no seu ritmo</span></li>
+                    <li><strong>Centro</strong><span>de Nova Iguaçu</span></li>
+                </ul>
+            </div>
         </section>
+
+        <section class="secao cursos" id="cursos" aria-labelledby="titulo-cursos">
+            <div class="container">
+                <div class="cursos__cabeca">
+                    <div data-revelar>
+                        <p class="rotulo">Cursos</p>
+                        <h2 id="titulo-cursos">Escolha o seu <span class="script script--escuro">instrumento</span>.</h2>
+                    </div>
+                    <p class="cursos__introducao" data-revelar style="--atraso: .1s">
+                        Nove caminhos para começar — ou recomeçar — na música. Todas as aulas acontecem
+                        com acompanhamento de professores qualificados, no seu ritmo e no seu nível.
+                    </p>
+                </div>
+
+                <ul class="cursos__grade">
+                    <li data-revelar>
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Viol%C3%A3o." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">01</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/violao.webp" alt="" width="500" height="500" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Violão</h3>
+                                <span class="curso__descricao">Primeiros acordes, ritmo e repertório: a base para tocar e acompanhar músicas do seu jeito.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de violão pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar style="--atraso: .06s">
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Guitarra." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">02</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/guitarra.webp" alt="" width="1408" height="768" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Guitarra</h3>
+                                <span class="curso__descricao">Técnica, timbres e improvisação para quem quer explorar riffs, solos e diferentes estilos.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de guitarra pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar style="--atraso: .12s">
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Contrabaixo." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">03</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/contrabaixo.webp" alt="" width="500" height="500" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Contrabaixo</h3>
+                                <span class="curso__descricao">Groove, levada e harmonia para sustentar a banda e dar corpo à música.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de contrabaixo pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar>
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Canto." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">04</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/canto.webp" alt="" width="500" height="500" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Canto</h3>
+                                <span class="curso__descricao">Respiração, afinação, interpretação e presença de palco para desenvolver a sua voz.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de canto pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar style="--atraso: .06s">
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Piano." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">05</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/piano.webp" alt="" width="677" height="369" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Piano</h3>
+                                <span class="curso__descricao">Leitura, coordenação e expressão musical em um repertório que acompanha o seu nível.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de piano pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar style="--atraso: .12s">
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Violino." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">06</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/violino.webp" alt="" width="500" height="500" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Violino</h3>
+                                <span class="curso__descricao">Postura, afinação e sonoridade para quem quer se aprofundar na música clássica e além.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de violino pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar>
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Saxofone." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">07</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/saxofone.webp" alt="" width="500" height="500" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Saxofone</h3>
+                                <span class="curso__descricao">Embocadura, respiração e improvisação para explorar o som marcante do sax.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de saxofone pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar style="--atraso: .06s">
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Teclado." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">08</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/teclado.webp" alt="" width="677" height="369" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Teclado</h3>
+                                <span class="curso__descricao">Acordes, arranjos e timbres para tocar em bandas, igrejas e apresentações.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de teclado pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li data-revelar style="--atraso: .12s">
+                        <a class="curso" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20Bateria." target="_blank" rel="noopener">
+                            <span class="curso__numero" aria-hidden="true">09</span>
+                            <span class="curso__figura"><img src="assets/otimizadas/bateria.webp" alt="" width="1408" height="768" loading="lazy"></span>
+                            <div class="curso__corpo">
+                                <h3 class="curso__nome">Bateria</h3>
+                                <span class="curso__descricao">Ritmo, coordenação e groove para construir a base de qualquer música.</span>
+                                <span class="curso__acao">Agendar aula <span class="sr-only">de bateria pelo WhatsApp (abre em nova aba)</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+
+                <p class="cursos__nota" data-revelar>
+                    Não sabe por onde começar? <a href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20ajuda%20para%20escolher%20um%20curso." target="_blank" rel="noopener">Fale com a gente <span class="sr-only">pelo WhatsApp (abre em nova aba)</span></a> e conte o que você quer aprender.
+                </p>
+            </div>
+        </section>
+
+        <section class="secao experiencia" id="experiencia" aria-labelledby="titulo-experiencia">
+            <div class="experiencia__fundo" aria-hidden="true">
+                <img src="assets/otimizadas/instrumentos.webp" alt="" width="1717" height="916" loading="lazy">
+            </div>
+
+            <div class="container experiencia__grade">
+                <div class="experiencia__intro" data-revelar>
+                    <p class="rotulo rotulo--claro">A experiência</p>
+                    <h2 id="titulo-experiencia">Música não é só técnica. <span class="script">É conexão.</span></h2>
+                    <p>
+                        Vídeos soltos, dúvidas acumuladas e a sensação de estar sempre começando do zero:
+                        aprender sozinho pode ser frustrante. Aqui você tem direção, prática e apoio —
+                        ao lado de pessoas que vivem o mesmo sonho.
+                    </p>
+                    <a class="botao botao--verde" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">
+                        Quero começar
+                        <span class="sr-only"> (abre em nova aba)</span>
+                    </a>
+                </div>
+
+                <ul class="experiencia__lista">
+                    <li data-revelar>
+                        <span class="experiencia__numero" aria-hidden="true">01</span>
+                        <div>
+                            <h3>Acompanhamento de verdade</h3>
+                            <p>Professor, método e correção de rota ao longo do caminho. Você não aprende no escuro.</p>
+                        </div>
+                    </li>
+                    <li data-revelar style="--atraso: .08s">
+                        <span class="experiencia__numero" aria-hidden="true">02</span>
+                        <div>
+                            <h3>Bandas e pocket shows</h3>
+                            <p>Os alunos têm a oportunidade de interagir, formar bandas e se apresentar em pocket shows frequentes.</p>
+                        </div>
+                    </li>
+                    <li data-revelar style="--atraso: .16s">
+                        <span class="experiencia__numero" aria-hidden="true">03</span>
+                        <div>
+                            <h3>Do iniciante ao avançado</h3>
+                            <p>Atendemos alunos de todas as idades e níveis. Se você prefere aprender no seu ritmo, sem pressão, também é bem-vindo.</p>
+                        </div>
+                    </li>
+                    <li data-revelar style="--atraso: .24s">
+                        <span class="experiencia__numero" aria-hidden="true">04</span>
+                        <div>
+                            <h3>Um ambiente que impulsiona</h3>
+                            <p>Estrutura preparada e instrumentos de alta qualidade para você estudar com conforto e evoluir.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao visita" id="visite" aria-labelledby="titulo-visite">
+            <div class="container">
+                <div class="visita__cabeca" data-revelar>
+                    <p class="rotulo">Venha nos conhecer</p>
+                    <h2 id="titulo-visite">O próximo passo pode ser uma <span class="script script--escuro">aula</span>.</h2>
+                    <p>
+                        Agende uma visita e descubra uma metodologia moderna, um ambiente inspirador
+                        e viva a experiência de uma aula experimental gratuita, sem compromisso.
+                    </p>
+                </div>
+
+                <div class="visita__grade">
+                    <div class="contato" data-revelar>
+                        <h3>Fale com a escola</h3>
+
+                        <ul class="contato__lista">
+                            <li>
+                                <span class="contato__icone" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                                </span>
+                                <div>
+                                    <span class="contato__rotulo">Endereço</span>
+                                    <address>R. Azis Rachid, 29 — Centro<br>Nova Iguaçu — RJ, 26255-200</address>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contato__icone" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                </span>
+                                <div>
+                                    <span class="contato__rotulo">WhatsApp</span>
+                                    <a href="https://wa.me/5521959565247" target="_blank" rel="noopener">(21) 95956-5247 <span class="sr-only">(abre em nova aba)</span></a>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contato__icone" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                                </span>
+                                <div>
+                                    <span class="contato__rotulo">Instagram</span>
+                                    <a href="https://www.instagram.com/musicalformacaoschool1/" target="_blank" rel="noopener">@musicalformacaoschool1 <span class="sr-only">(abre em nova aba)</span></a>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <a class="botao botao--escuro" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20visita%20para%20conhecer%20a%20escola." target="_blank" rel="noopener">
+                            Agendar uma visita
+                            <span class="sr-only"> pelo WhatsApp (abre em nova aba)</span>
+                        </a>
+
+                        <a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Azis+Rachid%2C+29+-+Centro%2C+Nova+Igua%C3%A7u+-+RJ%2C+26255-200" target="_blank" rel="noopener">
+                            Traçar rota no Google Maps
+                            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+                            <span class="sr-only"> (abre em nova aba)</span>
+                        </a>
+                    </div>
+
+                    <div class="mapa" data-revelar style="--atraso: .12s">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d919.7780222100838!2d-43.453653730496214!3d-22.761221162042936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x996705d7777c75%3A0xce41dcc2afc4ba32!2sR.%20Azis%20Rachid%2C%2029%20-%20Centro%2C%20Nova%20Igua%C3%A7u%20-%20RJ%2C%2026255-200!5e0!3m2!1spt-BR!2sbr!4v1775580689174!5m2!1spt-BR!2sbr"
+                            title="Mapa com a localização da Musical Formação em Nova Iguaçu"
+                            width="640"
+                            height="480"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen></iframe>
+                        <p class="mapa__legenda">
+                            <span aria-hidden="true">●</span>
+                            Centro de Nova Iguaçu — RJ
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="instagram" aria-label="Instagram da escola">
+            <div class="container">
+                <a href="https://www.instagram.com/musicalformacaoschool1/" target="_blank" rel="noopener">
+                    <span class="instagram__icone" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </span>
+                    <span class="instagram__texto">
+                        <span class="instagram__rotulo">Acompanhe a escola</span>
+                        <strong>@musicalformacaoschool1</strong>
+                    </span>
+                    <span class="instagram__acao">
+                        Ver no Instagram
+                        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+                    </span>
+                    <span class="sr-only"> (abre em nova aba)</span>
+                </a>
+            </div>
+        </aside>
     </main>
-     <footer><p>©  Musical Formação. Todos os direitos reservados.</p></footer>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <footer class="rodape">
+        <div class="container rodape__grade">
+            <div class="rodape__marca">
+                <a href="#inicio" aria-label="Musical Formação — voltar ao início">
+                    <img src="assets/otimizadas/logo.webp" alt="Musical Formação" width="555" height="192" loading="lazy">
+                </a>
+                <p>Escola de música no Centro de Nova Iguaçu. Aulas para todas as idades, do iniciante ao palco.</p>
+                <div class="rodape__sociais">
+                    <a href="https://wa.me/5521959565247" target="_blank" rel="noopener" aria-label="WhatsApp da Musical Formação (abre em nova aba)">
+                        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/musicalformacaoschool1/" target="_blank" rel="noopener" aria-label="Instagram da Musical Formação (abre em nova aba)">
+                        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <nav class="rodape__navegacao" aria-label="Navegação do rodapé">
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#escola">A escola</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#experiencia">Experiência</a></li>
+                    <li><a href="#visite">Visite</a></li>
+                </ul>
+            </nav>
+
+            <div class="rodape__contato">
+                <h3>Contato</h3>
+                <address>
+                    R. Azis Rachid, 29 — Centro<br>
+                    Nova Iguaçu — RJ, 26255-200
+                </address>
+                <a href="https://wa.me/5521959565247" target="_blank" rel="noopener">(21) 95956-5247 <span class="sr-only">(abre em nova aba)</span></a>
+                <a href="https://www.instagram.com/musicalformacaoschool1/" target="_blank" rel="noopener">@musicalformacaoschool1 <span class="sr-only">(abre em nova aba)</span></a>
+            </div>
+        </div>
+
+        <div class="container rodape__base">
+            <p>© <span id="ano-atual">2026</span> Musical Formação. Todos os direitos reservados.</p>
+            <p>Desenvolvido por <a href="https://github.com/wilson385" target="_blank" rel="noopener">Wilson Oliveira <span class="sr-only">(abre em nova aba)</span></a>.</p>
+        </div>
+    </footer>
+
+    <aside class="zap-area" aria-label="Atendimento rápido">
+        <a class="zap" href="https://wa.me/5521959565247?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Musical%20Forma%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener" aria-label="Agendar aula experimental pelo WhatsApp (abre em nova aba)">
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+    </aside>
+
+    <script src="script.js"></script>
 </body>
 </html>
